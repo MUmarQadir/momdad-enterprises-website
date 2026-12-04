@@ -1,22 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://azurestaticapps.net</loc>
+    <loc>https://white-cliff-0dd1e6b00.3.azurestaticapps.net/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://azurestaticapps.netabout.html</loc>
+    <loc>https://white-cliff-0dd1e6b00.3.azurestaticapps.net/about.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://azurestaticapps.netprivacy.html</loc>
+    <loc>https://white-cliff-0dd1e6b00.3.azurestaticapps.net/privacy.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://azurestaticapps.netterms.html</loc>
+    <loc>https://white-cliff-0dd1e6b00.3.azurestaticapps.net/terms.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.5</priority>
   </url>
