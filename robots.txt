@@ -1,4 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 
-Sitemap: https://white-cliff-0dd1e6b00.3.azurestaticapps.net/sitemap.xml
+Sitemap: https://momdadenterprises.github.io/sitemap.xml
