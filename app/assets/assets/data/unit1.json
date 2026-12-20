@@ -1,0 +1,37 @@
+{
+  "Hello & Goodbye": [
+    {"type": "word_bank", "prompt": "Assalam o alaikum, aap kaise hain?", "answer": ["Hello", "how", "are", "you"], "bank": ["how", "Hello", "you", "is", "are", "who"], "rule": "Use 'are' with 'you'."},
+    {"type": "typed", "prompt": "Subah bakhair.", "answer": ["Good", "morning"], "rule": "The morning greeting is 'Good morning'."},
+    {"type": "listening", "prompt": "Kal milte hain.", "answer": ["See", "you", "tomorrow"], "bank": ["you", "See", "yesterday", "tomorrow", "Look"], "rule": "Say 'See you tomorrow'."},
+    {"type": "typed", "prompt": "Allah hafiz, apna khayal rakhna.", "answer": ["Goodbye", "take", "care"], "rule": "The phrase is 'take care'."},
+    {"type": "speaking", "prompt": "Subah bakhair, aap kaise hain?", "answer": ["Good", "morning", "how", "are", "you"], "rule": "Say each word clearly: Good morning, how are you."}
+  ],
+  "Introducing Yourself": [
+    {"type": "word_bank", "prompt": "Mera naam Ali hai.", "answer": ["My", "name", "is", "Ali"], "bank": ["name", "My", "Ali", "I", "is", "am"], "rule": "Start with 'My name is'."},
+    {"type": "typed", "prompt": "Main aik student hoon.", "answer": ["I", "am", "a", "student"], "rule": "Use 'am' with 'I' and 'a' before 'student'."},
+    {"type": "listening", "prompt": "Main Pakistan se hoon.", "answer": ["I", "am", "from", "Pakistan"], "bank": ["from", "I", "Pakistan", "of", "am", "is"], "rule": "Use 'from' for your country."},
+    {"type": "typed", "prompt": "Meri umar bees saal hai.", "answer": ["I", "am", "twenty", "years", "old"], "rule": "For age, say 'I am', not 'I have'."},
+    {"type": "speaking", "prompt": "Aap se mil kar khushi hui.", "answer": ["Nice", "to", "meet", "you"], "rule": "Say: Nice to meet you."}
+  ],
+  "Polite Phrases": [
+    {"type": "word_bank", "prompt": "Meharbani karke meri madad karein.", "answer": ["Please", "help", "me"], "bank": ["me", "Please", "my", "help", "helps"], "rule": "Use 'me' after 'help'."},
+    {"type": "typed", "prompt": "Aap ka bohat shukriya.", "answer": ["Thank", "you", "very", "much"], "rule": "Say 'very much', not 'very many'."},
+    {"type": "listening", "prompt": "Maaf kijiye, mujhe der ho gayi.", "answer": ["Sorry", "I", "am", "late"], "bank": ["I", "Sorry", "late", "later", "am", "is"], "rule": "Say 'I am late'."},
+    {"type": "typed", "prompt": "Kya main andar aa sakta hoon?", "answer": ["May", "I", "come", "in"], "rule": "Ask permission with 'May I'."},
+    {"type": "speaking", "prompt": "Maaf kijiye, kya aap meri madad kar sakte hain?", "answer": ["Excuse", "me", "can", "you", "help", "me"], "rule": "Say: Excuse me, can you help me."}
+  ],
+  "Simple Questions": [
+    {"type": "word_bank", "prompt": "Aap ka naam kya hai?", "answer": ["What", "is", "your", "name"], "bank": ["your", "is", "What", "name", "my", "are"], "rule": "Start with 'What is'."},
+    {"type": "typed", "prompt": "Aap kahan rehte hain?", "answer": ["Where", "do", "you", "live"], "rule": "Use 'do' with 'you'."},
+    {"type": "listening", "prompt": "Yeh kya hai?", "answer": ["What", "is", "this"], "bank": ["is", "What", "these", "this", "are"], "rule": "Use 'is this' for one thing."},
+    {"type": "typed", "prompt": "Kya aap English bolte hain?", "answer": ["Do", "you", "speak", "English"], "rule": "Begin the question with 'Do you'."},
+    {"type": "speaking", "prompt": "Aap ki umar kya hai?", "answer": ["How", "old", "are", "you"], "rule": "Say: How old are you."}
+  ],
+  "Unit 1 Review": [
+    {"type": "word_bank", "prompt": "Main kal school gaya tha.", "answer": ["I", "went", "to", "school", "yesterday"], "bank": ["to", "go", "yesterday", "I", "the", "school", "went"], "rule": "Past tense: use 'went', not 'go'."},
+    {"type": "typed", "prompt": "Meri behan doctor hai.", "answer": ["My", "sister", "is", "a", "doctor"], "rule": "Use 'is' for one person and 'a' before 'doctor'."},
+    {"type": "listening", "prompt": "Hum roz subah paani peete hain.", "answer": ["We", "drink", "water", "every", "morning"], "bank": ["drink", "We", "morning", "every", "water", "drinks", "the"], "rule": "'We' takes 'drink', not 'drinks'."},
+    {"type": "typed", "prompt": "Aap kaise hain?", "answer": ["How", "are", "you"], "rule": "Use 'are' with 'you'."},
+    {"type": "speaking", "prompt": "Aap ka din acha guzre.", "answer": ["Have", "a", "nice", "day"], "rule": "Say: Have a nice day."}
+  ]
+}
