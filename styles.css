@@ -314,3 +314,10 @@ footer {
     padding: 60px 0 50px;
   }
 }
+
+.brand img { border-radius: 8px; }
+nav { flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+.btn-group.left { justify-content: flex-start; }
+.flags { display: flex; gap: 12px; margin-bottom: 24px; }
+.flags svg { width: 96px; height: 64px; border: 1px solid var(--border); }
+@media (max-width: 960px) { .nav-wrap { flex-direction: column; height: auto; padding: 12px 24px; gap: 8px; } }
