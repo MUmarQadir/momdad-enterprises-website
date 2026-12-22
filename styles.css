@@ -323,7 +323,7 @@ nav { flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
 @media (max-width: 960px) { .nav-wrap { flex-direction: column; height: auto; padding: 12px 24px; gap: 8px; } }
 
 /* Flag backdrop and pillars */
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url(flags-bg.svg) center / cover; opacity: .24; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url(pakturk-banner.svg) center / cover; opacity: .35; }
 .hero h1, .hero p, .section-header p, .legal-wrap p, .legal-wrap li { text-shadow: 0 1px 8px #0F141B; }
 .hero p, .section-header p, .card p, .legal-wrap p, .legal-wrap li { color: #D5DBE4; }
 .card { background: rgba(22, 29, 39, .85); }
